@@ -12,7 +12,7 @@
 
 This repository contains the **Hi-TPH** dataset, a large-scale **Hi**erarchical dataset for **T**CR-**pH**LA binding prediction, and corresponding codes used for data collection and benchmarks, accompanying our [Resource article in Nature Computational Science](https://doi.org/10.1038/s43588-026-01073-y).
 
-<!-- See our Research Briefing (*coming soon*) for a concise overview of the motivation, key findings, and takeaways of this work. -->
+See our [Research Briefing](https://www.nature.com/articles/s43588-026-01109-3) for a concise overview of our motivation, key findings, and takeaways of this work.
 
 
 
