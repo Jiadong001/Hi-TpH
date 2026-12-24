@@ -416,10 +416,17 @@ def seed_worker(worker_id):
 
 def data_loader(data_path, batch_size, fold, rand_neg, num_workers, pep_max_len, tcr_max_len, level,
                 comp_cols):
-    train_df = pd.read_csv(os.path.join(data_path,"train_data_fold{}.csv".format(fold)))
-    valid_df = pd.read_csv(os.path.join(data_path,"valid_data_fold{}.csv".format(fold)))
-    # train_df = pd.read_csv(os.path.join(data_path,"filtered_train_data_fold{}.csv".format(fold)))
-    # valid_df = pd.read_csv(os.path.join(data_path,"filtered_valid_data_fold{}.csv".format(fold)))
+    # Extract base level without any suffix (e.g., "2_basic" -> "2")
+    base_level = level.split('_')[0]
+
+    # train_df = pd.read_csv(os.path.join(data_path,"train_data_fold{}.csv".format(fold)))
+    # valid_df = pd.read_csv(os.path.join(data_path,"valid_data_fold{}.csv".format(fold)))
+    if base_level == "4":   # no overlap, no filtering
+        train_df = pd.read_csv(os.path.join(data_path,"train_data_fold{}.csv".format(fold)))
+        valid_df = pd.read_csv(os.path.join(data_path,"valid_data_fold{}.csv".format(fold)))
+    else:
+        train_df = pd.read_csv(os.path.join(data_path,"filtered_train_data_fold{}.csv".format(fold)))
+        valid_df = pd.read_csv(os.path.join(data_path,"filtered_valid_data_fold{}.csv".format(fold)))
     test_df = pd.read_csv(os.path.join(data_path,"test_data_fold{}.csv".format(fold)))
     
     # Extract required components
@@ -460,9 +467,6 @@ def data_loader(data_path, batch_size, fold, rand_neg, num_workers, pep_max_len,
         "3": level_3_Dataset,
         "4": level_3_Dataset,
     }
-
-    # Extract base level without any suffix (e.g., "2_basic" -> "2")
-    base_level = level.split('_')[0]
 
     if rand_neg:
         print(f"RN in level{level}")

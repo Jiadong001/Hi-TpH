@@ -18,9 +18,9 @@ esm2_650m_checkpoint = "facebook/esm2_t33_650M_UR50D"
 
 #### local (downloaded from huggingface website)
 protalbert_checkpoint = "/data/lujd/huggingface/hub/prot_albert"
-esm2_8m_checkpoint = "/data/lujd/huggingface/hub/esm2_t6_8M_UR50D"
-esm2_35m_checkpoint = "/data/lujd/huggingface/hub/esm2_t12_35M_UR50D"
-esm2_150m_checkpoint = "/data/lujd/huggingface/hub/esm2_t30_150M_UR50D"
+esm2_8m_checkpoint = "/NAS/lujd/huggingface/hub/esm2_t6_8M_UR50D"
+esm2_35m_checkpoint = "/NAS/lujd/huggingface/hub/esm2_t12_35M_UR50D"
+esm2_150m_checkpoint = "/NAS/lujd/huggingface/hub/esm2_t30_150M_UR50D"
 esm2_3b_checkpoint = "/NAS/lujd/huggingface/hub/esm2_t36_3B_UR50D"
 
 
