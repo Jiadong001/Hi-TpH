@@ -196,6 +196,9 @@ conda install matplotlib seaborn jupyter notebook
 
 **We have uploaded checkpoints of Hi-TPH-PLMs to [HuggingFace🤗: Jiadong001/Hi-TPH-PLMs](https://huggingface.co/Jiadong001/Hi-TPH-PLMs).**
 
+> [!NOTE]
+> **Shortcut-check suite:** When evaluating new methods on Hi-TPH held-out sets, we recommend running the [`shortcut-check`](./shortcut-check/) suite alongside standard metrics to verify shortcut-free performance.
+
 
 ## 📖 Citation
 
